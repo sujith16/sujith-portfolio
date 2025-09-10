@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sujith — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --accent: #ff4d6d; /* light red */
+      --bg: #0a0a0a;
+      --text: #f5f5f5;
+      --muted: #a1a1aa;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { text-decoration: none; color: var(--accent); }
+
+    /* Navbar */
+    header {
+      position: fixed; top: 0; left: 0; width: 100%;
+      background: rgba(10,10,10,0.9);
+      padding: 15px 40px;
+      display: flex; justify-content: space-between; align-items: center;
+      z-index: 1000;
+      border-bottom: 1px solid #1f1f1f;
+    }
+    .logo { font-size: 20px; font-weight: 700; color: var(--accent); }
+    nav { display: flex; gap: 20px; }
+    nav a { color: var(--text); font-weight: 500; transition: 0.3s; }
+    nav a:hover { color: var(--accent); }
+
+    /* Hero Section */
+    .hero {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 120px 10% 60px;
+      min-height: 100vh;
+    }
+    .hero-text { flex: 1; }
+    .hero-text h1 {
+      font-size: 2.5rem; font-weight: 700;
+      color: var(--accent); margin-bottom: 20px;
+    }
+    .hero-text p { font-size: 1rem; color: var(--muted); margin-bottom: 20px; }
+    .socials a {
+      font-size: 1.5rem; margin-right: 15px; color: var(--accent);
+    }
+    .hero-img {
+      flex: 0.7; display: flex; justify-content: center;
+    }
+    .hero-img img {
+      width: 260px; height: 260px; border-radius: 50%;
+      border: 4px solid var(--accent);
+      box-shadow: 0 0 30px var(--accent);
+      object-fit: cover;
+    }
+
+    /* Sections */
+    section {
+      padding: 80px 10%;
+    }
+    section h2 {
+      font-size: 2rem; text-align: center;
+      margin-bottom: 40px; color: var(--accent);
+    }
+    .content { max-width: 900px; margin: auto; color: var(--muted); }
+
+    /* Daily Learning list */
+    ul { padding-left: 20px; }
+    ul li {
+      margin-bottom: 12px;
+      list-style-type: disc;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center; padding: 20px;
+      border-top: 1px solid #1f1f1f; color: var(--muted);
+    }
+
+    @media (max-width: 900px) {
+      .hero { flex-direction: column; text-align: center; }
+      .hero-img { margin-top: 30px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <div class="logo">Sujith</div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#learning">Daily Learning</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <h1>TAKE A LOOK INTO MY CAREER HIGHLIGHTS!!!</h1>
+      <p>Hello! I'm <b>Sujith</b>, a passionate Power BI Developer and Data Analyst.</p>
+      <div class="socials">
+        <a href="#">🔗</a>
+        <a href="#">💻</a>
+        <a href="mailto:sujithchandrasekaran16@gmail.com">✉️</a>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img src="profile.jpg" alt="Sujith Profile">
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="content">
+      <p>Motivated Power BI Developer with expertise in data visualization and analysis, eager to apply skills to real-world challenges. Seeking opportunities to create impactful dashboards, optimize data insights, and enhance technical expertise.</p>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education">
+    <h2>Education</h2>
+    <div class="content">
+      <p><b>B.Tech in Artificial Intelligence & Data Science</b>, KGiSL Institute of Technology (2021–2025)</p>
+      <p><b>Higher Secondary</b>, Sri Vinayaga Matric Hr. Sec. School (2019–2021)</p>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience">
+    <h2>Experience</h2>
+    <div class="content">
+      <p><b>Emerging Technologies - Python (Jul–Aug 2024)</b> — Analyzed hotel booking data, identified patterns & insights.</p>
+      <p><b>Aroganam Business (Jun–Jul 2023)</b> — Worked with React Bootstrap for front-end development.</p>
+      <p><b>Cisco Intern (May–Jun 2023)</b> — Learned Cisco Packet Tracer, built a basic network.</p>
+      <p><b>Edunet Virtual (Jan 2023)</b> — Focused on AI, cloud computing, and data science projects.</p>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="content">
+      <p>Python • SQL • Pandas • Numpy • Data Visualization • Data Analytics • Power BI • Data Science • Figma • SEO • Audience Awareness</p>
+    </div>
+  </section>
+
+  <!-- Daily Learning -->
+  <section id="learning">
+    <h2>Daily Learning</h2>
+    <div class="content">
+      <ul>
+        <li>Learned about HTML structure and hosting portfolio on GitHub Pages.</li>
+        <li>Practiced SQL joins and queries for data analysis.</li>
+        <li>Explored basics of Power BI dashboards.</li>
+        <!-- Add more bullet points for each new learning -->
+      </ul>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="content">
+      <p>Email: <a href="mailto:sujithchandrasekaran16@gmail.com">sujithchandrasekaran16@gmail.com</a></p>
+      <p>Phone: +91 8667095317</p>
+      <p>LinkedIn: <a href="#">linkedin.com/in/yourprofile</a></p>
+      <p>GitHub: <a href="#">github.com/yourusername</a></p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© <span id="year"></span> Sujith | Built with ❤️ using HTML & CSS</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
